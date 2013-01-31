@@ -1,11 +1,11 @@
-## Fork the repo
+## 1. Fork the repo
 
 [Fork][fork] the [Async website repo][repo] and clone the forked repo:
 
     git clone git@github.com:USERNAME/asyncjs.github.com.git
 
 
-## Create a new event post
+## 2. Create a new event post
 
 Copy the blank event template file at [_posts/0000-01-01-_blank.md][blank] ([raw][blank-raw]) and rename it using the event's date (YYYY-MM-DD) and "tag" (this can be anything):
 
@@ -13,7 +13,7 @@ Copy the blank event template file at [_posts/0000-01-01-_blank.md][blank] ([raw
     cp _posts/0000-01-01-_blank.md _posts/2013-04-14-myapp.md
 
 
-## Edit the meta data
+## 3. Edit the meta data
 
 Edit the new file and change the following meta data:
 
@@ -24,14 +24,14 @@ Edit the new file and change the following meta data:
  * name: John Doe
  * link: http://example.com/johndoe
 
-## (optional) Add a photo
+## 4. (optional) Add a photo
 
 If you're feeling adventurous, then you can go ahead and search for an inspirational [Creative Commons][cc] photo on Flickr to beautify the post, e.g. [flickr.com/search/?l=cc&ss=0&ct=6&mt=all&adv=1&s=int&q=light](http://www.flickr.com/search/?l=cc&ss=0&ct=6&mt=all&adv=1&s=int&q=light)
 
 Enter the image src, photo page URL, photo title and author in the "image" meta data.
 
 
-## Describe the event
+## 5. Describe the event
 
 Add some content to the page about the event. For example:
 
@@ -43,7 +43,7 @@ Add some content to the page about the event. For example:
 Remember to include relevant URLs to libraries, concepts, people, etc. [Markdown][markdown] can be used to add links and formatting.
 
 
-## Push the changes
+## 6. Push the changes
 
 Push your changes to your forked repo:
 
@@ -52,7 +52,7 @@ Push your changes to your forked repo:
     git push origin master
 
 
-## Send a pull request
+## 7. Send a pull request
 
 To notify us that we can merge in your changes, send a [pull request][pr] through the GitHub site.
 
