@@ -1,12 +1,21 @@
-Fork the [Async website repo][repo]:
+## Fork the repo
 
-    git clone git://github.com/asyncjs/asyncjs.github.com.git
+[Fork][fork] the [Async website repo][repo] and clone the forked repo:
 
-Copy the blank event template at [_posts/0000-01-01-_blank.md][blank] ([raw][blank-raw]), using the date (YYYY-MM-DD) and "tag" (can be anything) for the new event:
+    git clone git@github.com:USERNAME/asyncjs.github.com.git
 
+
+## Create a new event post
+
+Copy the blank event template file at [_posts/0000-01-01-_blank.md][blank] ([raw][blank-raw]) and rename it using the event's date (YYYY-MM-DD) and "tag" (this can be anything):
+
+    cd asyncjs.github.com
     cp _posts/0000-01-01-_blank.md _posts/2013-04-14-myapp.md
 
-The following meta data at the start of the new page can be changed:
+
+## Edit the meta data
+
+Edit the new file and change the following meta data:
 
 * title: The title for the event
 * summary: A short one-line summary of the event.
@@ -15,26 +24,40 @@ The following meta data at the start of the new page can be changed:
  * name: John Doe
  * link: http://example.com/johndoe
 
-If you're feeling adventurous, then you can go ahead and search for an inspirational [Creative Commons][cc] photo on Flickr to beautify the post, e.g. [flickr.com/search/?l=cc&ss=0&ct=6&mt=all&adv=1&s=int&q=light](http://www.flickr.com/search/?l=cc&ss=0&ct=6&mt=all&adv=1&s=int&q=light) - then edit the appropriate "image" meta data for the image src, photo page, title and author
+## (optional) Add a photo
 
-Then, add some content to the page about the event. For example:
+If you're feeling adventurous, then you can go ahead and search for an inspirational [Creative Commons][cc] photo on Flickr to beautify the post, e.g. [flickr.com/search/?l=cc&ss=0&ct=6&mt=all&adv=1&s=int&q=light](http://www.flickr.com/search/?l=cc&ss=0&ct=6&mt=all&adv=1&s=int&q=light)
+
+Enter the image src, photo page URL, photo title and author in the "image" meta data.
+
+
+## Describe the event
+
+Add some content to the page about the event. For example:
 
 * What is the talk about?
 * Who is it for?
 * Why is it useful / what will people gain?
 * Who is John Doe (the speaker)
-* Include relevant URLs
-* [Markdown][markdown] can be used
 
-Then push your changes:
+Remember to include relevant URLs to libraries, concepts, people, etc. [Markdown][markdown] can be used to add links and formatting.
+
+
+## Push the changes
+
+Push your changes to your forked repo:
 
     git add _posts
     git commit -m "Add new event"
     git push origin master
 
-And send a [pull request][pr] for the repo's changes through the GitHub site.
+
+## Send a pull request
+
+To notify us that we can merge in your changes, send a [pull request][pr] through the GitHub site.
 
 [repo]: https://github.com/asyncjs/asyncjs.github.com
+[fork]: https://github.com/asyncjs/asyncjs.github.com/fork_select
 [blank]: https://github.com/asyncjs/asyncjs.github.com/blob/master/_posts/0000-01-01-_blank.md
 [blank-raw]: https://raw.github.com/asyncjs/asyncjs.github.com/master/_posts/0000-01-01-_blank.md
 [markdown]: http://daringfireball.net/projects/markdown/syntax
