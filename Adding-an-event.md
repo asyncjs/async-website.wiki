@@ -3,14 +3,14 @@
 [Fork][fork] the [Async website repo][repo] and clone the forked repo:
 
     git clone git@github.com:USERNAME/asyncjs.github.com.git
-    cd asyncjs.github.com
 
 
 ## 2. Create a new event post
 
 Copy the blank event template file at [/_posts/0000-01-01-_blank.md][blank-raw] and rename it using the event's date (YYYY-MM-DD) and a representative URL "slug". The slug will be used as the path on the Async website - e.g. http://asyncjs.com/myapp/
 
-    cp _posts/0000-01-01-_blank.md _posts/2013-04-14-myapp.md
+    cd asyncjs.github.com/_posts/
+    cp 0000-01-01-_blank.md 2013-04-14-myapp.md
 
 
 ## 3. Edit the meta data
@@ -47,8 +47,8 @@ Remember to include relevant URLs to libraries, concepts, people, etc. [Markdown
 
 Push your changes to your forked repo:
 
-    git add _posts
-    git commit -m "Add new event"
+    git add .
+    git commit -m "Add new event post"
     git push origin master
 
 
