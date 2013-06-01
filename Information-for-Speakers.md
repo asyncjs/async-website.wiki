@@ -6,11 +6,11 @@ This page gives some information regarding what to expect on the night itself, t
 ***
 # Format
 
-Doors open to [The Skiff](www.theskiff.org) at 7.15pm. Attendees are usually milling around from then, so feel free to get down and have a chat with your audience beforehand. The audience number varies, but it is usually between 15 and 30 people.
+Doors open to [The Lab for the Recently Possible](http://l4rp.com/) at 7.15pm. Attendees are usually milling around from then, so feel free to get down and have a chat with your audience beforehand. The audience number varies, but it is usually between 15 and 30 people.
 
 The talk starts at 7.45pm, and continues until about 9.15pm including questions, answers, and general discussion. How you wish to divide your time is up to you.
 
-Following the talk, we usually head to [the Eagle](http://www.theeaglebrighton.co.uk/) for a spot of post-talk chat.
+Following the talk, we usually head to [the Eagle](http://www.theeaglebrighton.co.uk/) or another nearby pub for a spot of post-talk chat.
 
 # The Audience
 
