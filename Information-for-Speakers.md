@@ -10,7 +10,7 @@ Doors open to [The Lab for the Recently Possible](http://l4rp.com/) at 7.15pm. A
 
 The talk starts at 7.45pm, and continues until about 9.15pm including questions, answers, and general discussion. How you wish to divide your time is up to you.
 
-Following the talk, we usually head to [the Eagle](http://www.theeaglebrighton.co.uk/) or another nearby pub for a spot of post-talk chat.
+Following the talk, we usually head to [the Prince George](http://www.princegeorgebrighton.co.uk/) or another nearby pub for a spot of post-talk chat.
 
 # The Audience
 
@@ -26,6 +26,6 @@ If you are feeling _super_ helpful and have a working knowledge of Git, you coul
 
 The most important thing is to **relax**. Async is a supportive environment of like-minded coders. We are all curious cats, and appreciate you taking the time to deliver the speech.
 
-We have a projector that you can use, however please bring your own laptop with your speech, or give us advanced notice if this is not possible. The projector has a relatively low resolution (can be 800 x 600) so make sure to do a run through of your slides at that setting beforehand.
+We have a projector that you can use, however please bring your own laptop with your speech, or give us advanced notice if this is not possible. The projector has a good resolution (up to 1920 x 1080) but it is best to support other resolutions just in case we have a problem on the night.
 ***
 If you have any questions at all, or want to bounce ideas off us, please email either [Prem](mailto:p@dharmafly.com) or [Alastair](mailto:alastair.lockie@gmail.com). We're here to help!
