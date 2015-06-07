@@ -6,7 +6,7 @@ This page gives some information regarding what to expect on the night itself, t
 ***
 # Format
 
-Doors open to [68 Middle St](http://68middle.st/) at 7.15pm. Attendees are usually milling around from then, so feel free to get down and have a chat with your audience beforehand. The audience number varies, but it is usually between 15 and 30 people.
+Doors open to [68 Middle St](http://68middle.st/) at 7.15pm. *Speakers are asked to arrive between 7pm and 7.15pm*. Please let us know if you will be arriving earlier and we will arrange somebody to meet you, but 68 Middle St is a working office up until 7pm. Attendees are usually milling around from 7.15pm, so feel free to get down and have a chat with your audience before the talk. The audience number varies, but it is usually between 15 and 30 people.
 
 The talk starts at 7.45pm, and continues until about 9.15pm including questions, answers, and general discussion. How you wish to divide your time is up to you.
 
