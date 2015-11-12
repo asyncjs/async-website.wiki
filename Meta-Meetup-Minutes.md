@@ -16,6 +16,14 @@
 
 ## Organisational help
 
+
+***
+
+***
+
+***
+
+
 # 16th July
 
 ## Schedule
@@ -124,3 +132,4 @@ Action (potential hosts): Volunteer to host for topics you are interested in
      - Make sure women feel welcome
      - An indication of which topics will be welcome
      - Open source bias if practical (this includes speakers)
+***
