@@ -1,23 +1,74 @@
 # 12th Nov
 
+## AL OR SOMEBODY TO CREATE ISSUES ON GITHUB FOR ACTIONS
+
 ## Minutes of Last Meeting
+
+- Sponsorship; was good but let's limit it a bit more. 
+- DO NOT WANT any kind of control over content.
+- Bring somebody from further afield which we couldn't normally?
+- Have alternate meetings sponsored?
+- _Tom Parslow to_ contact speaker from Norway and ask if they would come if we pay for them to come?
+- Speakers on hot topics should get good attendance so may be worth the money
 
 ## Venue
 
+- No objections
+
 ## Hosts
+
+- Everyone from last time plus Rosa
 
 ## Future topics
 
+- Fundamentals of computer science (James Hugman?): maybe a series of lightning talks for the evening? Add an event in March, add gist for topics that people can vote/volunteer on.
+
 ## Website revamp
+
+- Yann already building a yeoman generator for metalsmith. Let's keep the same design.
+- GraphQL talk not up yet, Julian has been chased. ADD THE UPCOMING EVENTS AS SOON AS THEY ARE CONFIRMED!
+- Calendar widget
+- A bit embarrassing to ask for a PR; most people don't have time/headspace. Something more self service would be great.
+- Prose.io gives you a web interface for Github Pages.
 
 ## Videos
 
+- Big applause for Graham Smith for keeping up :)
+- Hannah (Yann's gf) has 300gb of talks that she's willing to put up. _Graham Smith to_ liaise.
+- Is it worth it? Not a lot of viewings but can be valuable for the speaker themselves.
+- Add to JSWeekly etc
+
 ## Attendance
+
+- Publishing up front could help!
+- 'Tags' for beginner/intermediate/advanced talks? - Just indicate expected audience
 
 ## Diversity/Schedule
 
+- Better to keep to every 2 weeks.
+- Good to reach out to more women to come and talk.
+- _Rosa to_ reach out to contacts in She Codes and Codebar
+- _Julian to_ reach out to contact in FLOSSIE
+- _Ali_ to do talk on women's events
+- Use sponsorship money to bring more women speakers from further afield (highlight motive to sponsor)
+- _Everybody to_ try and find one woman speaker who they want to come and talk.
+- Code of Conduct (adapt http://confcodeofconduct.com/) and announce _why_ we're doing that - also ensure we have a point of conduct (Ali and Rosa volunteered)
+- Order soft drinks as well
+- Consider contacting a catering company
+- Look at middle eastern mezzes
+
 ## Organisational help
 
+- Get visibility of issues!!! AL to publish and tell people during meetup
+
+## AOB
+
+- Adblock: use a cdn (there's a raw github cdn now!)
+- The Unit might sponsor (_Ali L_ to chase up)
+- Next metameetup Q1 2016
+- Tom Parslow keen to do another ES6 golf. Tom to organise on a separate night at the skiff.
+- Add invite page to slack
+- Add link to wiki on homepage
 
 ***
 
