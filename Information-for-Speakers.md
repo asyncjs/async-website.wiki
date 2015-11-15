@@ -18,14 +18,12 @@ You can assume that all attendees will have at least a basic understanding of we
 
 # Before the talk
 
-Please let us know the title of your talk in advance, as well as a description that we can post on [asyncjs.com](http://asyncjs.com). Tell us what the talk is about, who it's aimed at, what will people gain from it, and a bit about yourself. Include any URLs that you'd like to be linked in the post, and a picture if you have one in mind.
-
-If you are feeling _super_ helpful and have a working knowledge of Git, you could even help us out and create the post yourself! [Instructions can be found on this wiki.](https://github.com/asyncjs/asyncjs.github.com/wiki/Adding-an-event)
+Please let us know the title of your talk in advance (hello@asyncjs.com), as well as a description that we can post on [asyncjs.com](http://asyncjs.com). Tell us what the talk is about, who it's aimed at, what will people gain from it, and a bit about yourself. Include any URLs that you'd like to be linked in the post, and a picture if you have one in mind.
 
 # The talk itself
 
 The most important thing is to **relax**. Async is a supportive environment of like-minded coders. We are all curious cats, and appreciate you taking the time to deliver the speech.
 
-We have a projector that you can use, however please bring your own laptop with your speech, or give us advanced notice if this is not possible. The projector has a good resolution (up to 1920 x 1080) but it is best to support other resolutions just in case we have a problem on the night.
+We have a projector that you can use, however please bring your own laptop with your speech, or give us advanced notice if this is not possible. The projector has a good resolution (up to 1920 x 1080) but it is best to support other resolutions just in case we have a problem on the night. We'd recommend keeping important content in the top two thirds of the screen to ensure people at the back can see it.
 ***
-If you have any questions at all, or want to bounce ideas off us, please email either [Alastair](mailto:alastair.lockie@gmail.com) or [Chris](mailto:me@chrisnewtn.com). We're here to help!
+If you have any questions at all, or want to bounce ideas off us, please email [Alastair](mailto:alastair.lockie@gmail.com).
