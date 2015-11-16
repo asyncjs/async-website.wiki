@@ -1,7 +1,5 @@
 # 12th Nov
 
-## AL OR SOMEBODY TO CREATE ISSUES ON GITHUB FOR ACTIONS
-
 ## Minutes of Last Meeting
 
 - Sponsorship; was good but let's limit it a bit more. 
@@ -49,7 +47,6 @@
 - Good to reach out to more women to come and talk.
 - _Rosa to_ reach out to contacts in She Codes and Codebar
 - _Julian to_ reach out to contact in FLOSSIE
-- _Ali_ to do talk on women's events
 - Use sponsorship money to bring more women speakers from further afield (highlight motive to sponsor)
 - _Everybody to_ try and find one woman speaker who they want to come and talk.
 - Code of Conduct (adapt http://confcodeofconduct.com/) and announce _why_ we're doing that - also ensure we have a point of conduct (Ali and Rosa volunteered)
