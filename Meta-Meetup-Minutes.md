@@ -1,3 +1,9 @@
+Agenda for next meetup (all welcome to contribute):
+
+- Formalise process akin to Moscow.js? See https://github.com/MoscowJS, particularly speaker & organiser
+- Offload video production to Pusher?
+- Further fleshing out of Computer Science 101 events.
+
 # 12th Nov
 
 ## Minutes of Last Meeting
