@@ -4,6 +4,7 @@ Agenda for next meetup (all welcome to contribute):
 - Offload video production to Pusher?
 - Further fleshing out of Computer Science 101 events.
 - Use of slack
+- Local events promotion
 - Meta-meetup frequency
 
 # 12th Nov
