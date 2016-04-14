@@ -1,11 +1,65 @@
 Agenda for next meetup (all welcome to contribute):
 
+- What happens if ali get hits by a bus?
+
+Let's cross that bridge when we come to it
+
 - Formalise process akin to Moscow.js? See https://github.com/MoscowJS, particularly speaker & organiser
+
+Sushi.js -> Ali to look into it and come up with a set of proposals
+
 - Offload video production to Pusher?
+
+We should maintain copyright. Opt out for certain speakers.
+
+Willing to let them trial it
+
+(Fabien willing to automate promotion)
+
 - Further fleshing out of Computer Science 101 events.
+
+Take the module you really enjoyed at university and teach it to the group.
+Link up with codebar.
+Onramp between beginning to program and getting your first job
+Some basics and some advanced topics e.g. neural networks 101.
+Different kind of meetup to Async?
+Don't call it Computer Science 101!!
+Have 15 min at start or end of meetup
+Not long enough with questions
+Need a lot more talks that aren't just javascript - make that clear!
+Terminal/bash would be really useful
+Don't formalise it into 'every other async'
+Copyrights?
+Loose focus on js/web? 
+
+Talk about whatever you want, but should be understandable by a JS dev
+Rebrand as a general web meetup slowly
+More collaborations with other meetups! Talk to functional brighton etc. - AL to talk to Brighton Java
+At end of meeting, say "if you wanna speak, doesn't have to be about JS"
+We're interested in smart people who can make it accessible
+
+(Julian raised that if pusher are filming, we should remove the marker line on the screen)
+Julian has a magic eraser!
+
 - Use of slack
+
+Not a problem for people that don't use it
+Get self-invite to slack - ask yann
+Add an announcements channel with limited authorship that people can set their notifications on
+
 - Local events promotion
+
+Turn up to the event! We'll give them a minute at the start
+Ask for tweet to retweet!!
+Carry on sending to google group
+
+(Yann promotes ludum dare this weekend)
+
 - Meta-meetup frequency
+
+Twice yearly unless there's anything urgent to discuss
+
+- AOB
 
 # 12th Nov
 
