@@ -16,7 +16,7 @@ Willing to let them trial it
 
 (Fabien willing to automate promotion)
 
-- Further fleshing out of Computer Science 101 events.
+Further fleshing out of Computer Science 101 events.
 
 - Take the module you really enjoyed at university and teach it to the group.
 - Link up with codebar.
