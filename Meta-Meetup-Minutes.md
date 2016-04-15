@@ -18,25 +18,25 @@ Willing to let them trial it
 
 - Further fleshing out of Computer Science 101 events.
 
-Take the module you really enjoyed at university and teach it to the group.
-Link up with codebar.
-Onramp between beginning to program and getting your first job
-Some basics and some advanced topics e.g. neural networks 101.
-Different kind of meetup to Async?
-Don't call it Computer Science 101!!
-Have 15 min at start or end of meetup
-Not long enough with questions
-Need a lot more talks that aren't just javascript - make that clear!
-Terminal/bash would be really useful
-Don't formalise it into 'every other async'
-Copyrights?
-Loose focus on js/web? 
+- Take the module you really enjoyed at university and teach it to the group.
+- Link up with codebar.
+- Onramp between beginning to program and getting your first job
+- Some basics and some advanced topics e.g. neural networks 101.
+- Different kind of meetup to Async?
+- Don't call it Computer Science 101!!
+- Have 15 min at start or end of meetup
+- Not long enough with questions
+- Need a lot more talks that aren't just javascript - make that clear!
+- Terminal/bash would be really useful
+- Don't formalise it into 'every other async'
+- Copyrights?
+- Loose focus on js/web? 
 
-Talk about whatever you want, but should be understandable by a JS dev
-Rebrand as a general web meetup slowly
-More collaborations with other meetups! Talk to functional brighton etc. - AL to talk to Brighton Java
-At end of meeting, say "if you wanna speak, doesn't have to be about JS"
-We're interested in smart people who can make it accessible
+- Talk about whatever you want, but should be understandable by a JS dev
+- Rebrand as a general web meetup slowly
+- More collaborations with other meetups! Talk to functional brighton etc. - AL to talk to Brighton Java
+- At end of meeting, say "if you wanna speak, doesn't have to be about JS"
+- We're interested in smart people who can make it accessible
 
 (Julian raised that if pusher are filming, we should remove the marker line on the screen)
 Julian has a magic eraser!
