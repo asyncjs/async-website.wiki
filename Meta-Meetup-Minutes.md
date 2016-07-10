@@ -1,4 +1,45 @@
-Agenda for next meetup (all welcome to contribute):
+### BDF Brainstorm 5th July 2016
+
+What worked well?
+
+- JavaScript jungle
+     - well prepared
+     - good mix of people (not just devs)
+     - important to have a good design
+     - right balance of constraints vs freedom
+
+JavaScript jungle in space or under the sea?
+
+Doing it in space:
+     - Have physics, and gravity?
+     - Larger area?
+     - Spawn bots at one or more places
+
+Doing it in the sea:
+     - Blue to black gradient
+     - Automatically sink
+     - Have a bit of sky at the top with waves that you can jump out of
+     - Taller than one screen; click to follow on a character?
+     - Call to arms for designers: blobfish vs pretty fish
+     - Designers can export in SVG
+     - Pete to ask Ruth to do a poster
+     - Include the top of Brighton Pier (pixel art?)
+     - http://www.piskelapp.com/
+     - Can we use Ben Hall’s audio API?
+
+Have other creative types, not just designers?
+Try to make sure that everyone is collaborating
+
+FISHCOTEQUE
+
+Next steps:
+
+     - Clone the repo, and rip out what’s unused
+     - Blue to black gradient for the background
+     - Get an example creature + docs
+     - Get it working on a subdomain
+
+### Meta Meetup 14th April 2016
 
 - What happens if ali get hits by a bus?
 
