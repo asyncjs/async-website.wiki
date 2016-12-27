@@ -1,3 +1,13 @@
+### Meta meetup Q1 2017
+
+- Website update from Yann?
+- Review of meetup frequency
+- Discuss moving away from Lanyrd again due to stability issues
+- Videos?
+- Future speakers/topics
+
+###
+
 ### BDF Brainstorm 5th July 2016
 
 What worked well?
