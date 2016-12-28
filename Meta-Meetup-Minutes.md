@@ -5,6 +5,7 @@
 - Discuss moving away from Lanyrd again due to stability issues
 - Videos?
 - Future speakers/topics
+- Venue - move to Skiff?
 
 ###
 
