@@ -1,7 +1,7 @@
 ### Meta meetup Q1 2017
 
 - Website update from Yann?
-- Review of meetup frequency
+- Review of meetup frequency (have social nights at the skiff on off nights?)
 - Discuss moving away from Lanyrd again due to stability issues
 - Videos?
 - Future speakers/topics
