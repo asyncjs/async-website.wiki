@@ -6,6 +6,8 @@
 - Videos?
 - Future speakers/topics
 - Venue - move to Skiff?
+- Sponsors
+- Non-pizza options during sponsored events?
 
 ###
 
