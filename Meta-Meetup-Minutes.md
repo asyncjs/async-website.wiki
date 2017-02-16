@@ -85,6 +85,7 @@ Prioritise, even if it means moving others around.
 
 Pretty popular!
 Would be good to have Harry and one or two others helping out.
+Tom is up for doing another nodeventure
 
 - Website update from Yann?
 
