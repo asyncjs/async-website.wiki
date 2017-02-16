@@ -9,7 +9,7 @@
 - Sponsors
 - Non-pizza options during sponsored events?
 - Speaker from Alexa?
-- Harry's snake game for BDF
+- Harry's snake game for BDF? https://hhogg.github.io/snake-heuristics/
 
 ###
 
