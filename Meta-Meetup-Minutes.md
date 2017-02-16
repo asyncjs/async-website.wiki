@@ -89,6 +89,9 @@ Tom is up for doing another nodeventure
 
 - Website update from Yann?
 
+Metalsmith migration nearly done!
+Can still use Github Pages via Travis.
+
 ###
 
 ### BDF Brainstorm 5th July 2016
