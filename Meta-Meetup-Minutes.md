@@ -2,95 +2,95 @@
 
 Attendees: Pete Goodman, Tom Parslow, James Hugman, Julian Weaver, Graham Smith
 
-- Review of meetup frequency (have social nights at the skiff on off nights?)
+# Review of meetup frequency (have social nights at the skiff on off nights?)
 
-Feels like it's busier each time so far this year. 
-Not too much enthusiasm for drinks on off nights; didn't work that well for Brighton Python. 
-There is scope for a more general purpose idea. Perhaps the attendees tonight can have a bit more of a push to use slack to get more of a community feeling. 
-Maybe have an _occasional_ social thing; e.g. summer/winter party?
-Would be good to have a beer/food sponsor for a social night.
-Julian offered a space for the summer.
+- Feels like it's busier each time so far this year. 
+- Not too much enthusiasm for drinks on off nights; didn't work that well for Brighton Python. 
+- There is scope for a more general purpose idea. Perhaps the attendees tonight can have a bit more of a push to use slack to get more of a community feeling. 
+- Maybe have an _occasional_ social thing; e.g. summer/winter party?
+- Would be good to have a beer/food sponsor for a social night.
+- Julian offered a space for the summer.
 
-- Future speakers/topics
+# Future speakers/topics
 
-There have been some pretty bad talks in the last six months. We should really keep up the quality.
-Should put any uncertain ones as part of a double bill.
-Dave Gurnell?
-Remi Shergold ⭐️ 
-Contact some big companies and get one talk a year - Brandwatch, ClearLeft, Cristiano Solarino.
-Open call for speakers on Twitter? Ask for RTs on Slack.
-Speaker from Alexa
-Would be good to have a talk on performance
-Introduction to React/Ember/Angular2 etc.
-Hiring/Managing JS devs
-An introduction to Git (for beginners) - Mary Rose Cook?
+- There have been some pretty bad talks in the last six months. We should really keep up the quality.
+- Should put any uncertain ones as part of a double bill.
+- Dave Gurnell?
+- Remi Shergold ⭐️ 
+- Contact some big companies and get one talk a year - Brandwatch, ClearLeft, Cristiano Solarino.
+- Open call for speakers on Twitter? Ask for RTs on Slack.
+- Speaker from Alexa
+- Would be good to have a talk on performance
+- Introduction to React/Ember/Angular2 etc.
+- Hiring/Managing JS devs
+- An introduction to Git (for beginners) - Mary Rose Cook?
 
-- More beginners
+# More beginners
 
-Intro to JS dev in 2017 - just ES6 and npm scripts etc. "Here's how to not have a terrible time". Julian happy to do it later in the summer. Work with Rosa/Ryan from Codebar? Follow up with a workshop.
-Have an earlier-stage speaker as well? "This much I know..."
-Ask egghead or Frontend Masters for a discount?
-Let's try to explain how to evaluate things, and what the big questions are (e.g. state management, DOM manipulation etc).
+- Intro to JS dev in 2017 - just ES6 and npm scripts etc. "Here's how to not have a terrible time". Julian happy to do it later in the summer. Work with Rosa/Ryan from Codebar? Follow up with a workshop.
+- Have an earlier-stage speaker as well? "This much I know..."
+- Ask egghead or Frontend Masters for a discount?
+- Let's try to explain how to evaluate things, and what the big questions are (e.g. state management, DOM manipulation etc).
 
-- Discuss moving away from Lanyrd again due to stability issues
+# Discuss moving away from Lanyrd again due to stability issues
 
-Let's look at Meetup again, incl. costings.
-Subsidise via beer costs?
+- Let's look at Meetup again, incl. costings.
+- Subsidise via beer costs?
 
-- Beers
+# Beers
 
-Make it clear that the donation is _completely_ separate.
-Set up a Patreon? Let's have an Async bank account
+- Make it clear that the donation is _completely_ separate.
+- Set up a Patreon? Let's have an Async bank account
 
-- Videos?
+# Videos?
 
-Between 12 and 250 viewers each time
-Not convinced about it
-Should we stream it and automatically upload? - *AL to talk to Brighton Java*
-Can be a boon to have it _not_ recorded for big name speakers.
-Yann/Graham to help with live streaming :)
+- Between 12 and 250 viewers each time
+- Not convinced about it
+- Should we stream it and automatically upload? - *AL to talk to Brighton Java*
+- Can be a boon to have it _not_ recorded for big name speakers.
+- Yann/Graham to help with live streaming :)
 
-- Venue - move to Skiff?
+# Venue - move to Skiff?
 
-Trial it there for a month.
-Projector is not great quality at the moment.
-Is there someone who can have ownership? Ali can have a key.
-Tom P to talk to John about the projector.
-Ali to pop round and see the space.
-Would be more community oriented and might help with diversity.
+- Trial it there for a month.
+- Projector is not great quality at the moment.
+- Is there someone who can have ownership? Ali can have a key.
+- Tom P to talk to John about the projector.
+- Ali to pop round and see the space.
+- Would be more community oriented and might help with diversity.
 
-- Sponsors
+# Sponsors
 
-No long-term sponsorship
-Skiff might help finding freelancers
-Self funding is also a possibility...?
+- No long-term sponsorship
+- Skiff might help finding freelancers
+- Self funding is also a possibility...?
 
-- Non-pizza options during sponsored events?
+# Non-pizza options during sponsored events?
 
-Nice to have snacks etc. like nuts and stuff
+- Nice to have snacks etc. like nuts and stuff
 
-- Diversity
+# Diversity
 
-Bovine Cemetry had an all-female panel.
-Have an all-female show'n'tell?
-Atmosphere _is_ welcoming, but we need to get more people through the door.
-Getting more women speakers really is the key.
-Everyone at the meta meetup should try to find one speaker.
-Dot!!!
-Codebar takeover - some women are getting to the "find a job" stage.
-Women-in-tech from London
-Prioritise, even if it means moving others around.
+- Bovine Cemetry had an all-female panel.
+- Have an all-female show'n'tell?
+- Atmosphere _is_ welcoming, but we need to get more people through the door.
+- Getting more women speakers really is the key.
+- Everyone at the meta meetup should try to find one speaker.
+- Dot speech!!!
+- Codebar takeover - some women are getting to the "find a job" stage.
+- Women-in-tech from London
+- Prioritise, even if it means moving others around.
 
-- Harry's snake game for BDF? https://hhogg.github.io/snake-heuristics/
+# Harry's snake game for BDF? https://hhogg.github.io/snake-heuristics/
 
-Pretty popular!
-Would be good to have Harry and one or two others helping out.
-Tom is up for doing another nodeventure
+- Pretty popular!
+- Would be good to have Harry and one or two others helping out.
+- Tom is up for doing another nodeventure
 
-- Website update from Yann?
+# Website update from Yann?
 
-Metalsmith migration nearly done!
-Can still use Github Pages via Travis.
+- Metalsmith migration nearly done!
+- Can still use Github Pages via Travis.
 
 ###
 
