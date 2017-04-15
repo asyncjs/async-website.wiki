@@ -34,12 +34,12 @@ speakers:
 
 If you're feeling adventurous, then you can go ahead and search for an inspirational [Creative Commons][cc] photo on Flickr to beautify the post, e.g. [flickr.com/search/?l=cc&ss=0&ct=6&mt=all&adv=1&s=int&q=light](https://www.flickr.com/search/?l=cc&ss=0&ct=6&mt=all&adv=1&s=int&q=light)
 
-Enter the image src, photo page URL, photo title and author in the `image:` meta data, like so:
+Enter the image src, photo page, photo title and author in the `image:` meta data, like so:
 
 ```yaml
 image:
   url:      https://c1.staticflickr.com/6/5683/32494523010_b74efe5202_k.jpg
-  title:    Light Painting
+  title:    Light Painting by Paolo Lottini
   link:     https://www.flickr.com/photos/pepe50/32494523010
 ```
 
