@@ -3,7 +3,7 @@
 [Fork][fork] the [Async website repo][repo] and clone the forked repo:
 
 ```bash
-$ git clone git@github.com:USERNAME/asyncjs.github.com.git
+$ git clone git@github.com:USERNAME/async-website.git
 ```
 
 
@@ -12,7 +12,7 @@ $ git clone git@github.com:USERNAME/asyncjs.github.com.git
 Copy the blank event template file at [/_posts/0000-01-01-_blank.md][blank-raw] and rename it using the event's date (YYYY-MM-DD) and a representative URL "slug". The slug will be used as the path on the Async website - e.g. https://asyncjs.com/my-event/
 
 ```bash
-$ cd asyncjs.github.com/_posts/
+$ cd async-website/_posts/
 $ cp 0000-01-01-_blank.md 2017-04-14-my-event.md
 ```
 
@@ -72,10 +72,10 @@ $ git push origin master
 To notify us that we can merge in your changes, send a [pull request][pr] through the GitHub site.
 
 
-[repo]: https://github.com/asyncjs/asyncjs.github.com
-[fork]: https://github.com/asyncjs/asyncjs.github.com#fork-destination-box
-[blank]: https://github.com/asyncjs/asyncjs.github.com/blob/master/_posts/0000-01-01-_blank.md
-[blank-raw]: https://raw.github.com/asyncjs/asyncjs.github.com/master/_posts/0000-01-01-_blank.md
+[repo]: https://github.com/asyncjs/async-website
+[fork]: https://github.com/asyncjs/async-website#fork-destination-box
+[blank]: https://github.com/asyncjs/async-website/blob/master/_posts/0000-01-01-_blank.md
+[blank-raw]: https://raw.github.com/asyncjs/async-website/master/_posts/0000-01-01-_blank.md
 [markdown]: https://daringfireball.net/projects/markdown/syntax
 [cc]: https://creativecommons.org
 [pr]: https://help.github.com/articles/using-pull-requests
