@@ -5,6 +5,7 @@
 - Check everyone's happy with The Skiff
 - Speaker/topic ideas
 - How to ensure actions are followed up on after meta-meetups (Ali!)
+- Restart lanyrd? Other solution?
 - "Discussion evening" suggestion from James Cowan, see below:
 
 > If you look at the Alt.net minutes that Mike Hadlow puts up, you will see how he does it:
