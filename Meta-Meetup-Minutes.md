@@ -1,8 +1,28 @@
-### Meta meetup Q1 2017
+# Meta meetup Q4 2017
+
+### Proposed agenda
+
+- Check everyone's happy with The Skiff
+- Speaker/topic ideas
+- How to ensure actions are followed up on after meta-meetups (Ali!)
+- "Discussion evening" suggestion from James Cowan, see below:
+
+> If you look at the Alt.net minutes that Mike Hadlow puts up, you will see how he does it:
+
+> http://brightonalt.net/7-February-2017.ashx
+
+> One of the questions discussed is "Best current framework for Rest APIs?
+
+> The format he uses is post it notes, where people write down what they want to talk about and then there is a vote to decide which to discuss - that is why he writes "Topics discussed (with number of votes)".
+
+> It is really easy way to do a meetup without organising any speakers.
+
+
+# Meta meetup Q1 2017
 
 Attendees: Pete Goodman, Tom Parslow, James Hugman, Julian Weaver, Graham Smith
 
-# Review of meetup frequency (have social nights at the skiff on off nights?)
+### Review of meetup frequency (have social nights at the skiff on off nights?)
 
 - Feels like it's busier each time so far this year. 
 - Not too much enthusiasm for drinks on off nights; didn't work that well for Brighton Python. 
