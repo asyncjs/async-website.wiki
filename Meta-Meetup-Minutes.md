@@ -3,6 +3,7 @@
 ### Proposed agenda
 
 - Check everyone's happy with The Skiff
+- Show'n'tell!
 - Speaker/topic ideas
 - How to ensure actions are followed up on after meta-meetups (Ali!)
 - Restart lanyrd? Other solution?
