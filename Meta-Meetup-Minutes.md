@@ -8,6 +8,7 @@
 - Restart lanyrd? Other solution?
 - Videos/YouTube
 - How to promote more
+- [Brighton Web Development Meetup](https://www.meetup.com/Brighton-Web-Development-Meetup/?_cookie-check=XTKm2FAKrxaYDDhu)
 - "Discussion evening" suggestion from James Cowan, see below:
 
 > If you look at the Alt.net minutes that Mike Hadlow puts up, you will see how he does it:
