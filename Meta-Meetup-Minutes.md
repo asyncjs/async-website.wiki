@@ -1,27 +1,87 @@
 # Meta meetup Q4 2017
 
-### Proposed agenda
+* Check everyone's happy with The Skiff
 
-- Check everyone's happy with The Skiff
-- Show'n'tell!
-- Speaker/topic ideas
-- How to ensure actions are followed up on after meta-meetups (Ali!)
-- Restart lanyrd? Other solution?
-- Videos/YouTube
-- How to promote more
-- [Brighton Web Development Meetup](https://www.meetup.com/Brighton-Web-Development-Meetup/?_cookie-check=XTKm2FAKrxaYDDhu)
-- "Discussion evening" suggestion from James Cowan, see below:
+Yes. Beneficial for the Skiff as well
 
-> If you look at the Alt.net minutes that Mike Hadlow puts up, you will see how he does it:
+* Show’n’tell!
 
-> http://brightonalt.net/7-February-2017.ashx
+Tom will find something (async/await)?
+Jake is up for it
+Prem sees it as a personal challenge to do something
+Dave S is also up for it
+Peter C
 
-> One of the questions discussed is "Best current framework for Rest APIs?
+* Speaker/topic ideas
 
-> The format he uses is post it notes, where people write down what they want to talk about and then there is a vote to decide which to discuss - that is why he writes "Topics discussed (with number of votes)".
+- i18l!!! (bbc world service?)
+- JSCodeGolf!
+- Server side rendering
+- Redux IRL - not just a Todo app!
+- Reason (OCaml which converts to JS) - tweet someone from Facebook
+- A “proper” AI talk
+- Async/await
+- Web Components
+- Puppeteer/Headless Chrome vs PhantomJS
+- Lighthouse (google may volunteer a speaker) - AL to ping Yann
+- iframes, permissions etc
+- css grid
 
-> It is really easy way to do a meetup without organising any speakers.
+* Restart lanyrd? Other solution?
 
+Peter’s Data Viz meet up has 750 members(!); pays for it out of his own pocket
+Ask BW to pay?
+Yann has a registered charity; could help with the bank account
+
+* Videos/YouTube
+
+- Will anyone actually watch it?
+- Important to post it on the website if we do do it
+- Would be great to have it live streamed (AL to talk to LW about it)
+    - Could livestream before it happens
+    - Would need mic’ing up
+    - Need to do a Cost/Benefit Analysis
+    - Worth talking to Jon at the Skiff? Likely to be yes if we set it up
+    - Needs “a device” for the streaming
+
+* How to promote more
+    * Posters at universities!
+    * AL to check that for google analytics
+    * Meetup :-D
+    * Chris H volunteered an email template (Yann to follow up)
+
+* Brighton Web Development Meetup
+
+Run by a recruiter
+Follow up with link to async site
+Point out it’s not formal
+There was previously a jQuery meet up; every month the organiser of jQuery Brighton hosted an async but it only lasted one month
+Prem says: “let them do what they like, we just focus on what we’re doing”
+Remy says: “what happened to crushing the skills of our enemies”
+
+* How to ensure actions are followed up on after meta-meetups (Ali!)
+
+- Trello
+- Github Issues/projects (there are loads of issues!)
+- AL to systematise the GH issues
+- Yann happy to badger (❤️) 
+
+* Momentum?
+
+- Would be good to know the stats of attendance
+- Dave G’s flow talk was well attended
+- Codebar was sparsely attended, but there could be many reasons for that
+- CSS talks etc can bring in a different crowd
+- AL can keep it going, but needs more help to push it forward
+- Prem says: “don’t wait to be asked, it’s your meetup”
+
+* "Discussion evening" suggestion from James Cowan:
+
+- Steve says it works really really well for the Alt.net meet up
+- Could keep it “themed”?
+- Steve to lead and organise in the new year
+- Great to get a diverse group
+- Worth being aware of “dominators”, good to mitigate against that
 
 # Meta meetup Q1 2017
 
