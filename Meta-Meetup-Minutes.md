@@ -1,3 +1,10 @@
+# Meta meetup Q2 2019
+
+* Speaker/topics ideas
+* Diversity
+* Brighton Digital Festival ideas
+* Meetup.com (again?)
+
 # Meta meetup Q4 2017
 
 * Check everyone's happy with The Skiff
