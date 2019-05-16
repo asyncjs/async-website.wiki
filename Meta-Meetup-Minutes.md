@@ -1,9 +1,77 @@
-# Meta meetup Q2 2019
+# Meta meetup Q2 2019 - Present: Niall, James H, Julian, Daniel, latterly Remi S
 
 * Speaker/topics ideas
+
+Svelte.js
+More double bills? Themed? Lightning talk before the main one a la Pixar?
+  - Beware of using this to "boost diversity" - better to have more left field talks
+AI in the web - chase Will from ProdPad? Brandwatcher?
+An evening of Codebaristas? - do Amuse Bouche before the main event
+Victory lap for previous speakers? Jake Archibald - COME BACK!
+UX talk? Danny Hope? Jesse?
+WASM/tensorflow - ask Google or Mozilla? - DvB to investigate FFConf speaker
+Another show'n'tell
+Christmas party with stuff? Pub Quiz/Code golf?
+Jaaaaaaames Hugman! In the next six months
+
 * Diversity
+
+Graph out the Async Diversity Watch tweets by @jhugman and correlate with speakers - what sort of talks/speakers give better diversity?
+Female brandwatchers who could talk about AI etc?
+Sussex university - Julian W happy to talk?
+Previous FFConf speakers?
+Speech about diversity in tech? e.g. barriers to entry etc
+Have a target for 2020 of e.g. 25% women speakers
+Find out what people from underrepresented communities want to hear about
+Have an "Async sponsored" Codebar - people chip in a tenner, or use a sponsor. Pair it up with a talk as well? Do it for BDF! - They might even pay some?
+Focus on inclusivity instead of diversity (although diversity is often the best way to achieve that)
+Friendliness & clique-iness are two sides of the same coin
+
 * Brighton Digital Festival ideas
+
+See above - Async sponsors Codebar
+Get a panel of asyncers and give them a quiz/mock the week type thing. Async question time? Plus drinking!
+Good for attendees to casually come along and be as involved or not as they like (maybe via a google doc?)
+
+Nutso ideas below:
+
+Referendum hacknight?
+Rock Paper Scissors bot or Chess bot etc
+Ask the Experts style of thing?
+Channel frogger (brexit)
+EXTREME mob programming - 30 people code the same thing, or collective code review?
+Pass the parcel with code
+BUG HUNT - where's the bug?
+Code review the most popular project from Github for that month
+Get speakers to do a talk with someone else's slides
+
 * Meetup.com (again?)
+
+Try it and see what happens
+James and Remi are keen to try it if cost is the only option
+Can we spend $15 in more productive ways?
+"How did you hear about us" questionnaire? - self selecting respondents...
+Not worth it to boost numbers, but maybe to boost diversity
+Puts extra onus on people to join meetup and then sign up.
+Raise sponsorship money and find someone to help boost diversity with the extra money
+
+* Guest hosts
+
+Yes - wary of it taking up more of AL's time
+Remi willing to help arrange etc. but not host
+AL to write up delegation instructions
+
+* 6th June
+
+Julian Weaver/James Hugman!!
+
+* AOB
+
+Book in show'n'tells/ask the experts etc in advance
+Codewalk - go for a walk and talk about code?
+Once per month = talk; once per talk = social
+
+***************************************************************************************************************
 
 # Meta meetup Q4 2017
 
