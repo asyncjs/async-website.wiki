@@ -2,7 +2,7 @@
 
 - Present: Niall Coleman-Clarke, James Hugman, Julian Weaver, Daniel van Berzon, latterly Remi Shergold
 
-# Speaker/topics ideas
+## Speaker/topics ideas
 
 * Svelte.js
 * More double bills? Themed? Lightning talk before the main one a la Pixar?
@@ -16,7 +16,7 @@
 * Christmas party with stuff? Pub Quiz/Code golf?
 * Jaaaaaaames Hugman! In the next six months
 
-# Diversity
+## Diversity
 
 * Graph out the Async Diversity Watch tweets by @jhugman and correlate with speakers - what sort of talks/speakers give better diversity?
 * Female brandwatchers who could talk about AI etc?
@@ -29,13 +29,13 @@
 * Focus on inclusivity instead of diversity (although diversity is often the best way to achieve that)
 * Friendliness & clique-iness are two sides of the same coin
 
-# Brighton Digital Festival ideas
+## Brighton Digital Festival ideas
 
 * See above - Async sponsors Codebar
 * Get a panel of asyncers and give them a quiz/mock the week type thing. Async question time? Plus drinking!
 * Good for attendees to casually come along and be as involved or not as they like (maybe via a google doc?)
 
-## Other ideas below:
+### Other ideas below:
 
 * Referendum hacknight?
 * Rock Paper Scissors bot or Chess bot etc
@@ -47,7 +47,7 @@
 * Code review the most popular project from Github for that month
 * Get speakers to do a talk with someone else's slides
 
-# Meetup.com (again?)
+## Meetup.com (again?)
 
 * Try it and see what happens
 * James and Remi are keen to try it if cost is the only option
@@ -57,17 +57,17 @@
 * Puts extra onus on people to join meetup and then sign up.
 * Raise sponsorship money and find someone to help boost diversity with the extra money
 
-# Guest hosts
+## Guest hosts
 
 * Yes - wary of it taking up more of AL's time
 * Remi willing to help arrange etc. but not host
 * AL to write up delegation instructions
 
-# 6th June
+## 6th June
 
 * Julian Weaver/James Hugman 🙏
 
-# AOB
+## AOB
 
 * Book in show'n'tells/ask the experts etc in advance
 * Codewalk - go for a walk and talk about code?
