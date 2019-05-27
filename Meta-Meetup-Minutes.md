@@ -9,7 +9,7 @@
   * Beware of using this to "boost diversity" - better to have more left field talks
 * AI in the web - chase Will from ProdPad? Brandwatcher?
 * An evening of Codebaristas? - do Amuse Bouche before the main event
-* Victory lap for previous speakers? Jake Archibald - COME BACK!
+* Victory lap for previous speakers? Ask Jake Archibald to come back!
 * UX talk? Danny Hope? Jesse Speake?
 * WASM/tensorflow - ask Google or Mozilla? - Daniel van Berzon to investigate FFConf speaker
 * Another show'n'tell
@@ -20,14 +20,14 @@
 
 * Graph out the Async Diversity Watch tweets by @jhugman and correlate with speakers - what sort of talks/speakers give better diversity?
 * Female brandwatchers who could talk about AI etc?
-* Sussex university - Julian W happy to talk?
+* Sussex university - Julian Weaver happy to liaise?
 * Previous FFConf speakers?
 * Speech about diversity in tech? e.g. barriers to entry etc
 * Have a target for 2020 of e.g. 25% women speakers
 * Find out what people from underrepresented communities want to hear about
-* Have an "Async sponsored" Codebar - people chip in a tenner, or use a sponsor. Pair it up with a talk as well? Do it for BDF! - They might even pay some?
+* Have an "Async sponsored" Codebar - people chip in a tenner, or use a sponsor. Pair it up with a talk as well? Do it for Brighton Digital Festival! - They might even pay some?
 * Focus on inclusivity instead of diversity (although diversity is often the best way to achieve that)
-* Friendliness & clique-iness are two sides of the same coin
+* Cautionary thought: Friendliness & clique-iness are two sides of the same coin
 
 ## Brighton Digital Festival ideas
 
@@ -50,7 +50,7 @@
 ## Meetup.com (again?)
 
 * Try it and see what happens
-* James and Remi are keen to try it if cost is the only option
+* James Hugman and Remi Shergold are keen to try it if cost is the only option
 * Can we spend $15 in more productive ways?
 * "How did you hear about us" questionnaire? - self selecting respondents...
 * Not worth it to boost numbers, but maybe to boost diversity
@@ -59,9 +59,9 @@
 
 ## Guest hosts
 
-* Yes - wary of it taking up more of AL's time
-* Remi willing to help arrange etc. but not host
-* AL to write up delegation instructions
+* Yes - wary of it taking up more of Ali Lockie's time
+* Remi Shergold willing to help arrange etc. but not host
+* Ali Lockie to write up delegation instructions
 
 ## 6th June
 
