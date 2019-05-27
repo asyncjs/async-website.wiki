@@ -10,7 +10,7 @@
 * AI in the web - chase Will from ProdPad? Brandwatcher?
 * An evening of Codebaristas? - do Amuse Bouche before the main event
 * Victory lap for previous speakers? Jake Archibald - COME BACK!
-* UX talk? Danny Hope? Jesse?
+* UX talk? Danny Hope? Jesse Speake?
 * WASM/tensorflow - ask Google or Mozilla? - DvB to investigate FFConf speaker
 * Another show'n'tell
 * Christmas party with stuff? Pub Quiz/Code golf?
