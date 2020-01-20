@@ -25,5 +25,15 @@ Please let us know the title of your talk in advance (hello@asyncjs.com), as wel
 The most important thing is to **relax**. Async is a supportive environment of like-minded coders. We are all curious cats, and appreciate you taking the time to deliver the speech.
 
 We have a projector that you can use, however please bring your own laptop with your speech, or give us advanced notice if this is not possible. The projector has a good resolution but it is best to support other resolutions just in case we have a problem on the night.
+
+# Inclusivity
+
+We can't exist without any of you, so know that Async is a better place because you are choosing to speak at one of our events! We make every effort to keep Async an environment that both audience and speakers can feel comfortable and welcome, regardless of background, race, sexual orientation, gender, or physical ability.
+
+If you're a confident speaker or feel you can go the extra mile, we've collected a list of points that can make a difference:
+
+- Men are 2.5 times more likely to ask questions than women at academic seminars, unless a woman asks the first question ([source](https://www.economist.com/science-and-technology/2017/12/07/women-ask-fewer-questions-than-men-at-seminars)). If you open up your talk to questions, consider picking a female participant first.
+
 ***
+
 If you have any questions at all, or want to bounce ideas off us, please email [Alastair](mailto:alastair.lockie@gmail.com).
