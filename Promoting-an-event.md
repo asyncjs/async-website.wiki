@@ -4,9 +4,29 @@
 
 See [Adding an event](Adding-an-event)
 
+## Async Socials
+
+### Twitter
+
+https://twitter.com/asyncjs
+
+_Instructions to follow_
+
+Encourage the Async community to retweet - it makes a big difference!
+
+### Facebook
+
+https://www.facebook.com/asyncjs
+
+_Instructions to follow_
+
 ## Async Google Group
 
 https://groups.google.com/g/asyncjs
+
+_Instructions to follow_
+
+## Async Slack
 
 _Instructions to follow_
 
